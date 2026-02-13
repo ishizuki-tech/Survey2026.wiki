@@ -1,17 +1,14 @@
-# 🏠 SurveyNav2026 — Builds & Downloads
-Updated: 2026-02-04 22:14
-
-## ⬇️ Latest
-- [[⬇️ Latest Build|Latest]]
-- tag: [[v0.0.1-20260204-220250]]
-- versionCode: `8`
-
-## Quick Links
-- [All Releases](https://github.com/ishizuki-tech/Survey2026/releases)
-- [Downloads Page (GH Pages)](https://ishizuki-tech.github.io/Survey2026)
+# 🏠 SurveyNav2026 Wiki Home
+Updated: 2026-02-13 20:46
 
 ## 📜 Build History (latest 20)
-- [[v0.0.1-20260204-220250]]
-- [[v0.0.1-20260204-213721]]
-- [[Build-v0.0.1-20260204-210805]]
-- [[v0.0.1-20260204-203319]]
+- [v0.0.1-20260213-203320](https://github.com/ishizuki-tech/Survey2026/wiki/v0.0.1-20260213-203320)
+- [v0.0.1-20260204-220250](https://github.com/ishizuki-tech/Survey2026/wiki/v0.0.1-20260204-220250)
+- [v0.0.1-20260204-213721](https://github.com/ishizuki-tech/Survey2026/wiki/v0.0.1-20260204-213721)
+- [v0.0.1-20260204-203319](https://github.com/ishizuki-tech/Survey2026/wiki/v0.0.1-20260204-203319)
+- [Latest](https://github.com/ishizuki-tech/Survey2026/wiki/Latest)
+- [HOME](https://github.com/ishizuki-tech/Survey2026/wiki/HOME)
+- [Build-v0.0.1-20260204-210805](https://github.com/ishizuki-tech/Survey2026/wiki/Build-v0.0.1-20260204-210805)
+
+## 🌐 GitHub Pages
+- [Downloads Page](https://ishizuki-tech.github.io/Survey2026)
