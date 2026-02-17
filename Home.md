@@ -1,13 +1,16 @@
-# 🏠 SurveyNav2026 Wiki Home
-Updated: 2026-02-13 22:19
+# 🏠 SurveyNav Wiki Home
+Updated: 2026-02-17 17:29
 
 ## 📜 Build History (latest 20)
+- [v0.0.1-20260217-171743](https://github.com/ishizuki-tech/Survey2026/wiki/v0.0.1-20260217-171743)
 - [v0.0.1-20260213-220726](https://github.com/ishizuki-tech/Survey2026/wiki/v0.0.1-20260213-220726)
 - [v0.0.1-20260213-210853](https://github.com/ishizuki-tech/Survey2026/wiki/v0.0.1-20260213-210853)
 - [v0.0.1-20260213-203320](https://github.com/ishizuki-tech/Survey2026/wiki/v0.0.1-20260213-203320)
 - [v0.0.1-20260204-220250](https://github.com/ishizuki-tech/Survey2026/wiki/v0.0.1-20260204-220250)
 - [v0.0.1-20260204-213721](https://github.com/ishizuki-tech/Survey2026/wiki/v0.0.1-20260204-213721)
 - [v0.0.1-20260204-203319](https://github.com/ishizuki-tech/Survey2026/wiki/v0.0.1-20260204-203319)
+- [_Sidebar](https://github.com/ishizuki-tech/Survey2026/wiki/_Sidebar)
+- [_Footer](https://github.com/ishizuki-tech/Survey2026/wiki/_Footer)
 - [Latest](https://github.com/ishizuki-tech/Survey2026/wiki/Latest)
 - [HOME](https://github.com/ishizuki-tech/Survey2026/wiki/HOME)
 - [Build-v0.0.1-20260204-210805](https://github.com/ishizuki-tech/Survey2026/wiki/Build-v0.0.1-20260204-210805)
