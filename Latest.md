@@ -1,8 +1,8 @@
 # ⭐ Latest Build
-Updated: 2026-02-23 22:59
+Updated: 2026-03-18 17:31
 
-- Latest tag: [v1.0.0-20260223-224759](https://github.com/ishizuki-tech/Survey2026/wiki/v1.0.0-20260223-224759)
+- Latest tag: [v0.0.1-20260318-172107](https://github.com/ishizuki-tech/Survey2026/wiki/v0.0.1-20260318-172107)
 
 ## ⬇️ Download
-- [Latest APK](https://github.com/ishizuki-tech/Survey2026/releases/download/v1.0.0-20260223-224759/app-release.apk)
+- [Latest APK](https://github.com/ishizuki-tech/Survey2026/releases/download/v0.0.1-20260318-172107/app-release.apk)
 - [All Releases](https://github.com/ishizuki-tech/Survey2026/releases)
